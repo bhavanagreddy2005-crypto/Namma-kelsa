@@ -1,0 +1,8 @@
+org.gradle.jvmargs=-Xmx2048m -Dfile.encoding=UTF-8
+android.useAndroidX=true
+kotlin.code.style=official
+android.nonTransitiveRClass=true
+
+# API Keys — replace with your actual keys before building
+MAPS_API_KEY=AIzaSyAkJSdyutk5rjhN_Dr3mdPeqAXNIbbtK4c
+GEMINI_API_KEY=AIzaSyB27-wrRQnR7RQoq80ji14Jcx6E3ubfLVA
